@@ -1,0 +1,4 @@
+tracker.db
+*.db
+__pycache__/
+.env
